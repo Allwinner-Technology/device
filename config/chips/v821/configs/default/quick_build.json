@@ -1,0 +1,18 @@
+{
+	"sdk_config": {
+		"ic": "v821",
+		"linux_dev": "openwrt",
+		"lunch_args": [
+			"V821",
+			"L2-WBX",
+			"115200"
+		]
+	},
+	"config_lists": [
+		[]
+	],
+	"build_options": {
+		"parallel_jobs": 96,
+		"auto_resize_on_pack_failure": true
+	}
+}

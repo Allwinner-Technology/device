@@ -1,0 +1,21 @@
+#!/bin/bash
+
+local sdk_top="${TINA_TOPDIR:-${LICHEE_TOP_DIR}}"
+local last_selected_chip_file="${sdk_top}/.buildconfig_chip"
+
+function read_config_value() {
+	local key="$1"
+	local value=""
+
+	if [[ -f "$last_selected_chip_file" ]]; then
+		value=$(grep -E "^${key}:=" "$last_selected_chip_file" | cut -d'=' -f2)
+	fi
+
+	echo "$value"
+}
+
+if [ -f "$last_selected_chip_file" ]; then
+  CHIP_NAME=$(read_config_value "SELECT_CHIP_VER")
+  CHIP_IMG_NAME=$(echo "$CHIP_NAME" | tr '[:upper:]' '[:lower:]')
+  IMG_NAME="${CHIP_IMG_NAME:0:10}${IMG_NAME:4}"
+fi

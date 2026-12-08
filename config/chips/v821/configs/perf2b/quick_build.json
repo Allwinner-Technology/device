@@ -1,0 +1,102 @@
+{
+	"sdk_config": {
+		"ic": "v821",
+		"linux_dev": "bsp",
+		"lunch_args": [
+			"V821",
+			"L2-WBX",
+			"115200"
+		]
+	},
+	"config_lists": [
+		[],
+		[
+			"musl_toolchain"
+		],
+		[
+			"glibc_toolchain"
+		],
+		[
+			"config_v821b_integrated_bluetooth"
+		],
+		[
+			"config_v821b_integrated_bluetooth_general"
+		],
+		[
+			"config_v821b_integrated_bluetooth_full"
+		],
+		[
+			"disable_v821_integrated_wifi"
+		],
+		[
+			[
+				"musl_toolchain",
+				"glibc_toolchain"
+			],
+			[
+				"enable_all_eyesee_mpp_test_samples"
+			],
+			[
+				"mpp_compile_static_lib",
+				"mpp_compile_dynamic_lib"
+			]
+		],
+		[
+			"enable_all_eyesee_mpp_test_samples",
+			"mpp_compile_static_lib"
+		],
+		[
+			"enable_all_eyesee_mpp_test_samples",
+			"mpp_compile_dynamic_lib"
+		],
+		[
+			"change_to_emmc"
+		],
+		[
+			"change_to_sdcard"
+		],
+		[
+			"change_to_nand"
+		],
+		[
+			"ipc_demo"
+		],
+		[
+			"cdr_demo"
+		],
+		[
+			"tuya_demo"
+		],
+		[
+			"enable_all_eyesee_mpp_test_samples"
+		],
+		[
+			[
+				"enable_all_eyesee_mpp_test_samples"
+			],
+			[
+				"one_gc2083_sensor"
+			]
+		],
+		[
+			[
+				"enable_all_eyesee_mpp_test_samples"
+			],
+			[
+				"one_gc4663_sensor(2in1)"
+			]
+		],
+		[
+			[
+				"enable_all_eyesee_mpp_test_samples"
+			],
+			[
+				"dual_gc2083_sensor"
+			]
+		]
+	],
+	"build_options": {
+		"parallel_jobs": 96,
+		"auto_resize_on_pack_failure": true
+	}
+}

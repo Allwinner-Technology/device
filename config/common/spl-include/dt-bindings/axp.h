@@ -1,0 +1,12 @@
+#ifndef __DT_BINDINGS_AXP_H__
+#define __DT_BINDINGS_AXP_H__
+
+#define AXP2202_CHIP_ID		0x03
+#define AXP8191_CHIP_ID		0x03
+#define AXP1530_CHIP_ID		0x48
+#define AXP313A_CHIP_ID		0x4B
+#define AXP313B_CHIP_ID		0x4C
+#define AXP323_CHIP_ID		0x49
+#define XPOWER1959_CHIP_ID	0x05
+
+#endif /* __DT_BINDINGS_AXP_H__ */

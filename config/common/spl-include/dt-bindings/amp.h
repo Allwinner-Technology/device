@@ -1,0 +1,9 @@
+#ifndef __DT_BINDINGS_AMP_H__
+#define __DT_BINDINGS_AMP_H__
+
+#define RPROC_FW_IN_PARTITION	0
+#define RPROC_FW_IN_BOOTPACKAGE 1
+
+#define RPROC_BOOT_STAGE_BOOT0	0
+
+#endif /* __DT_BINDINGS_AMP_H__ */
